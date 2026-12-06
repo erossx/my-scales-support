@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6841574175">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Shared recipe · My Scales</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="share.css">
+  <script src="share.js" defer></script>
+</head>
+<body><main>
+  <header><img src="../icon.png" alt=""><strong>My Scales</strong><nav aria-label="Language"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="ko" lang="ko">한국어</button></nav></header>
+  <p class="eyebrow" data-text="eyebrow">A recipe shared with you</p>
+  <h1 id="title" data-text="heading">Shared recipe</h1>
+  <p id="error" role="status" data-text="loading">Opening your recipe…</p>
+  <section id="recipe" hidden aria-labelledby="title">
+    <p data-text="intro">The shared amounts are ready to use. Open My Scales to adjust and save this recipe.</p>
+    <table><thead><tr><th scope="col" data-text="ingredient">Item</th><th scope="col" data-text="amount">Amount</th></tr></thead><tbody id="items"></tbody></table>
+    <div class="actions">
+      <a id="clip" class="button primary" data-text="clip">Preview in App Clip</a>
+      <p class="hint" data-text="clipHint">On iPhone or iPad, use the App Clip to calculate without installing the full app.</p>
+      <a id="open" class="button" data-text="open">Open in My Scales</a>
+    </div>
+  </section>
+  <section class="install" aria-labelledby="install-title">
+    <h2 id="install-title" data-text="installTitle">Keep your recipes together</h2>
+    <p id="install-note" data-text="installNote">If you install directly from the App Store, including on Mac, return to this same link after installation and choose “Open in My Scales” to add the recipe.</p>
+    <a class="button" href="https://apps.apple.com/app/id6841574175" data-text="store">Get My Scales on the App Store</a>
+    <button id="copy" class="copy" type="button" hidden data-text="copy">Copy this recipe link</button>
+    <p id="copy-status" class="hint" role="status"></p>
+  </section>
+  <footer><p class="hint" data-text="privacy">Your recipe is read on this device. This page does not upload it or use analytics.</p><a id="support" href="../?lang=en" data-text="support">Support</a> · <a id="privacy" href="../privacy.html?lang=en" data-text="privacyLink">Privacy</a></footer>
+  <noscript><p>Enable JavaScript to preview this recipe. / 레시피를 보려면 JavaScript를 켜 주세요.</p></noscript>
+</main></body></html>
