@@ -9,8 +9,8 @@
   <title>Shared recipe · My Scales</title>
   <link rel="icon" href="../icon.png">
   <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="share.css">
-  <script src="share.js" defer></script>
+  <link rel="stylesheet" href="share.css?v=6c30b1e86c7c">
+  <script src="share.js?v=e9a2110e433c" defer></script>
 </head>
 <body><main>
   <header><img src="../icon.png" alt=""><strong>My Scales</strong><nav aria-label="Language"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="ko" lang="ko">한국어</button></nav></header>
@@ -19,7 +19,11 @@
   <p id="error" role="status" data-text="loading">Opening your recipe…</p>
   <section id="recipe" hidden aria-labelledby="title">
     <p data-text="intro">The shared amounts are ready to use. Open My Scales to adjust and save this recipe.</p>
-    <table><thead><tr><th scope="col" data-text="ingredient">Item</th><th scope="col" data-text="amount">Amount</th></tr></thead><tbody id="items"></tbody></table>
+    <table><caption id="calculation-title" data-text="calculation">Ratio calculation</caption><thead><tr><th scope="col" data-text="ingredient">Item</th><th scope="col" data-text="amount">Amount</th></tr></thead><tbody id="items"></tbody></table>
+    <section id="cooking" hidden aria-labelledby="cooking-title">
+      <h2 id="cooking-title" data-text="cooking">Cooking instructions</h2>
+      <ol id="instructions"></ol>
+    </section>
     <div class="actions">
       <a id="clip" class="button primary" data-text="clip">Preview in App Clip</a>
       <p class="hint" data-text="clipHint">On iPhone or iPad, use the App Clip to calculate without installing the full app.</p>
